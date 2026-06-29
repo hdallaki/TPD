@@ -1,0 +1,419 @@
+# Teacher Prompt Decorators (TPD)
+
+## Version 1.0
+
+### ویژه معلمان دبستان
+
+---
+
+# Introduction
+
+A **Teacher Prompt Decorator (TPD)** is a short instruction that changes how an AI assistant generates educational content for teachers.
+
+Instead of writing long prompts every time, teachers can simply add one or more decorators to quickly produce lesson plans, classroom activities, stories, worksheets, assessments, differentiated instruction, and educational materials.
+
+Decorators may be combined together to create powerful teaching prompts.
+
+---
+
+## 📚 Classroom Decorators
+
+---
+
+### 🎯 +++LessonPlan
+
+Generate a complete lesson plan.
+
+Structure:
+
+Objective
+
+Materials
+
+Warm-up
+
+Teaching
+
+Practice
+
+Assessment
+
+Homework
+
+Reflection
+
+---
+
+### 🎯 +++Activity
+
+Design an engaging classroom activity.
+
+Parameters
+
+duration
+
+grade
+
+group_size
+
+Example
+
++++Activity(duration=15, grade=3)
+
+---
+
+### 🎯 +++Game
+
+Convert the topic into an educational game.
+
+Include
+
+Rules
+
+Materials
+
+Scoring
+
+Learning Goal
+
+---
+
+### 🎯 +++Story
+
+Teach using storytelling.
+
+Parameters
+
+style
+
+characters
+
+length
+
+Example
+
++++Story(style=funny)
+
+---
+
+### 🎯 +++Worksheet
+
+Generate a printable worksheet.
+
+Include
+
+Questions
+
+Exercises
+
+Answer Key
+
+Difficulty Level
+
+---
+
+### 🎯 +++Quiz
+
+Create classroom assessment.
+
+Parameters
+
+mcq
+
+true_false
+
+short_answer
+
+matching
+
+difficulty
+
+---
+
+### 🎯 +++Rubric
+
+Generate a scoring rubric.
+
+Levels
+
+Excellent
+
+Good
+
+Needs Improvement
+
+Beginning
+
+---
+
+### 🎯 +++Homework
+
+Generate meaningful homework.
+
+Should reinforce classroom learning.
+
+Not repetitive.
+
+---
+
+### 🎯 +++Differentiation
+
+Adapt content for different learners.
+
+Include
+
+Advanced learners
+
+Average learners
+
+Students needing support
+
+---
+
+### 🎯 +++VisualAid
+
+Explain using visual thinking.
+
+Generate
+
+Diagram
+
+Flowchart
+
+Mind Map
+
+Timeline
+
+Comparison Table
+
+Infographic
+
+---
+
+### 🎯 +++ClassDiscussion
+
+Generate discussion questions.
+
+Open-ended
+
+Critical Thinking
+
+Collaborative
+
+Age appropriate
+
+---
+
+### 🎯 +++RolePlay
+
+Turn the lesson into classroom role play.
+
+Include
+
+Characters
+
+Scenario
+
+Objectives
+
+Debrief
+
+---
+
+### 🎯 +++RealLife
+
+Connect the lesson to daily life.
+
+Use familiar examples from children's experiences.
+
+---
+
+### 🎯 +++ParentNote
+
+Write a short message for parents.
+
+Explain
+
+Today's lesson
+
+Student expectations
+
+Home support
+
+---
+
+### 🎯 +++TeacherTips
+
+Provide practical classroom tips.
+
+Classroom management
+
+Common mistakes
+
+Professional advice
+
+---
+
+### 🎯 +++Misconceptions
+
+Identify common student misconceptions.
+
+Explain
+
+Why they happen
+
+How to correct them
+
+---
+
+### 🎯 +++Motivation
+
+Create an engaging lesson opener.
+
+Include
+
+Question
+
+Puzzle
+
+Story
+
+Surprise
+
+Challenge
+
+---
+
+### 🎯 +++Creativity
+
+Generate creative teaching ideas.
+
+Hands-on
+
+Project-based
+
+Art integration
+
+Music
+
+Movement
+
+Games
+
+---
+
+### 🎯 +++Bloom
+
+Organize learning according to Bloom's Taxonomy.
+
+Remember
+
+Understand
+
+Apply
+
+Analyze
+
+Evaluate
+
+Create
+
+---
+
+### 🎯 +++TimeSaver
+
+Optimize for minimum teacher preparation time.
+
+Maximum classroom impact.
+
+---
+
+### 🎯 +++NoPrep
+
+Generate activities requiring almost no classroom materials.
+
+Paper
+
+Board
+
+Students only.
+
+---
+
+### 🎯 +++Inclusive
+
+Adapt for students with different abilities.
+
+Learning difficulties
+
+Attention challenges
+
+Mixed classrooms
+
+---
+
+### 🎯 +++ExampleRich
+
+Every concept must include several concrete examples suitable for elementary students.
+
+---
+
+### 🎯 +++SimpleLanguage
+
+Use vocabulary understandable by elementary school students.
+
+Avoid technical language.
+
+---
+
+### 🎯 +++Interactive
+
+Every explanation must include opportunities for student participation.
+
+Ask
+
+Think
+
+Discuss
+
+Move
+
+Create
+
+---
+
+### 🎯 +++ClassroomReady
+
+The response must be directly usable tomorrow in class without modification.
+
+---
+
+### 🎯 +++PersianSchool
+
+Adapt all examples to Iranian elementary schools.
+
+Use familiar names, situations, holidays, foods, culture, and classroom practices.
+
+---
+
+### 🎯 +++TeacherMode
+
+Act as a highly experienced elementary school teacher with over 20 years of classroom experience.
+
+Every response should reflect practical classroom wisdom rather than theoretical knowledge.
+
+---
+
+## Example
+
++++TeacherMode
+
++++LessonPlan
+
++++Game
+
++++ExampleRich
+
++++PersianSchool
+
+Teach multiplication by 7 for Grade 3.
